@@ -21,7 +21,6 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <body>
 <div class="app">
 
-<!-- 1. WELCOME -->
 <div id="p1" class="page active">
 <h1><span>SC</span> CARE</h1>
 <p class="sub">Connect • Care • Support</p>
@@ -30,7 +29,6 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <button class="btn login" onclick="show('p_login')">LOGIN</button>
 </div>
 
-<!-- 2. JOIN - 3 OPTION -->
 <div id="p2" class="page">
 <h2>JOIN NOW</h2>
 <p class="sub">Pehle Chuniye</p>
@@ -40,7 +38,6 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <button class="btn back" onclick="show('p1')">Back</button>
 </div>
 
-<!-- 3. LOGIN -->
 <div id="p_login" class="page">
 <h2>LOGIN</h2>
 <label>Mobile Number</label><input type="tel" placeholder="10 Digit Mobile">
@@ -48,12 +45,11 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <button class="btn back" onclick="show('p1')">Back</button>
 </div>
 
-<!-- 4A. LIFE PARTNER FORM - ALAG -->
 <div id="form_life" class="page">
 <h2>Life Partner - Form</h2>
 <label>Full Name</label><input type="text" placeholder="Full Name">
 <label>Father Name</label><input type="text" placeholder="Father Name">
-<label>Caste</label><input type="text" placeholder="Caste - Jaise Chamar, Jatav, Valmiki etc">
+<label>Caste</label><input type="text" placeholder="Caste">
 <label>Date of Birth</label><input type="date">
 <label>Height</label><input type="text" placeholder="Height">
 <label>Education</label><input type="text" placeholder="Education">
@@ -71,7 +67,6 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <button class="btn back" onclick="show('p2')">Back</button>
 </div>
 
-<!-- 4B. BUSINESS PARTNER FORM - ALAG -->
 <div id="form_business" class="page">
 <h2>Business Partner - Form</h2>
 <label>Full Name</label><input type="text" placeholder="Full Name">
@@ -92,7 +87,6 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <button class="btn back" onclick="show('p2')">Back</button>
 </div>
 
-<!-- 4C. SOCIAL WORKER FORM - ALAG -->
 <div id="form_social" class="page">
 <h2>Social Worker - Form</h2>
 <label>Full Name</label><input type="text" placeholder="Full Name">
@@ -112,7 +106,6 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;fon
 <button class="btn back" onclick="show('p2')">Back</button>
 </div>
 
-<!-- 5. HOME -->
 <div id="p4" class="page">
 <h2>SC CARE - Home</h2><p class="sub">Welcome</p>
 <p style="text-align:center">Aapka Form mil gaya.</p>
